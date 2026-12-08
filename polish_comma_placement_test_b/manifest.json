@@ -1,0 +1,13 @@
+{
+  "dataset": "polish_comma_placement_test_b",
+  "scorer": "comma_placement",
+  "version_label": "1.0.0",
+  "published_at": "2026-12-08T08:18:39.521624Z",
+  "source_data_repo": "ipipan/llms4eu-evaluations-datasets",
+  "source_data_revision": "2241deec3921188dd9d4325aea177d60c8362c66",
+  "code_revision": "c4b65c17a40aca7531b9070d87d1e45d068603c5",
+  "gold_repo": "ipipan/llms4eu-benchmarks-gold",
+  "gold_revision": "5b918c980ad6f68c20ef6dbebf8eec20c81f747f",
+  "inputs_file": "polish_comma_placement_test_b/inputs.jsonl",
+  "items": 186
+}

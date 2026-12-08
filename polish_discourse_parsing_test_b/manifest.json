@@ -1,0 +1,13 @@
+{
+  "dataset": "polish_discourse_parsing_test_b",
+  "scorer": "discourse_parsing",
+  "version_label": "1.0.0",
+  "published_at": "2026-12-08T08:19:35.305658Z",
+  "source_data_repo": "ipipan/llms4eu-evaluations-datasets",
+  "source_data_revision": "2241deec3921188dd9d4325aea177d60c8362c66",
+  "code_revision": "c4b65c17a40aca7531b9070d87d1e45d068603c5",
+  "gold_repo": "ipipan/llms4eu-benchmarks-gold",
+  "gold_revision": "d647c65441b1dfe53e56235b650ee52cf33a10e4",
+  "inputs_file": "polish_discourse_parsing_test_b/inputs.jsonl",
+  "items": 58
+}
