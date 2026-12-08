@@ -1,0 +1,13 @@
+{
+  "dataset": "polish_numeral_inflection_test_b",
+  "scorer": "numeral_inflection",
+  "version_label": "1.0.0",
+  "published_at": "2026-12-08T08:20:14.117104Z",
+  "source_data_repo": "ipipan/llms4eu-evaluations-datasets",
+  "source_data_revision": "2241deec3921188dd9d4325aea177d60c8362c66",
+  "code_revision": "c4b65c17a40aca7531b9070d87d1e45d068603c5",
+  "gold_repo": "ipipan/llms4eu-benchmarks-gold",
+  "gold_revision": "6c39fef736d288f0461a77a930a596e27b250daa",
+  "inputs_file": "polish_numeral_inflection_test_b/inputs.jsonl",
+  "items": 156
+}

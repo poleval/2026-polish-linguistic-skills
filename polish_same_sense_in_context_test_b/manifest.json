@@ -1,0 +1,13 @@
+{
+  "dataset": "polish_same_sense_in_context_test_b",
+  "scorer": "same_sense_in_context",
+  "version_label": "1.0.0",
+  "published_at": "2026-12-08T08:21:07.672956Z",
+  "source_data_repo": "ipipan/llms4eu-evaluations-datasets",
+  "source_data_revision": "2241deec3921188dd9d4325aea177d60c8362c66",
+  "code_revision": "c4b65c17a40aca7531b9070d87d1e45d068603c5",
+  "gold_repo": "ipipan/llms4eu-benchmarks-gold",
+  "gold_revision": "3178d8c0394d79f0a561e14d4b12de353167ce90",
+  "inputs_file": "polish_same_sense_in_context_test_b/inputs.jsonl",
+  "items": 66
+}
